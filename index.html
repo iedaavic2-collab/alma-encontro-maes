@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Encontro para Mães da ALMA, Escola para a Vida. 3 de dezembro, das 15h às 17h, em Alphaville.">
+<title>Encontro para Mães ALMA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Libre+Baskerville:wght@400&family=Jost:wght@400;500;600&display=swap">
+<style>
+/* Layout: espelha a arte do Instagram da ALMA. Fundo pêssego com degradê, vinho, dourado, serifa com itálico, retratos circulares e botão pílula vinho. */
+:root{
+  --wine:#6b0419;
+  --wine-deep:#4a0212;
+  --gold:#c9a266;
+  --gold-soft:#e7d3b0;
+  --peach:#f7e3d5;
+  --cream:#fcefe5;
+  --blush:#f6e0d1;
+  --coral:#d46343;
+  --ink:#3a1520;
+  --muted:#7a5560;
+  --serif:"Playfair Display",Georgia,serif;
+  --brand:"Libre Baskerville",Georgia,serif;
+  --sans:"Jost",system-ui,-apple-system,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;font-variant-numeric:lining-nums}
+p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.05;color:var(--wine);text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* topo */
+.hero{background:linear-gradient(160deg,#fbefe6 0%,var(--peach) 55%,var(--blush) 100%);margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:64px;position:relative;overflow:hidden}
+.arc{display:none;position:absolute;pointer-events:none;border:1.5px solid var(--gold);border-radius:50%;opacity:.55}
+.arc.a1{width:620px;height:620px;left:-380px;top:-300px}
+.arc.a2{width:760px;height:760px;right:-470px;bottom:-440px}
+.arc.a3{width:560px;height:560px;right:-340px;bottom:-380px;opacity:.35}
+.hero .wrap{position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:16px;justify-content:center;flex-wrap:wrap}
+.brand b{font-family:var(--serif);font-weight:500;font-size:1.9rem;letter-spacing:.34em;color:var(--wine);padding-left:.34em}
+.brand i{width:1px;height:26px;background:var(--wine);opacity:.5}
+.brand span{font-family:var(--brand);font-size:1.05rem;color:var(--wine)}
+.rule{width:96px;height:1.5px;background:var(--gold);margin:14px auto 0}
+.herogrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin-top:40px}
+.photo{position:relative;aspect-ratio:4/5;max-width:100%;border-radius:200px 200px 28px 28px;overflow:hidden;background:radial-gradient(120% 90% at 30% 25%,#f9d9c9 0%,#e5b9a4 45%,#b57a6c 100%);box-shadow:0 24px 60px rgba(106,27,46,.22);display:grid;place-items:center}
+.photo::after{content:"";position:absolute;inset:14px;border:1.5px solid rgba(255,255,255,.65);border-radius:188px 188px 18px 18px}
+.photo .mono{text-align:center;color:#fff;font-family:var(--serif);position:relative;z-index:1}
+.photo .mono strong{display:block;font-weight:500;font-size:3.2rem;letter-spacing:.3em;padding-left:.3em}
+.photo .mono small{font-size:1.1rem;font-style:italic;opacity:.9}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--coral)}
+.herotext{text-align:center}
+.herotext .info,.herotext .cta-row{text-align:left}
+.herotext .sub{margin-left:auto;margin-right:auto}
+.herotext .swoosh{margin-left:auto;margin-right:auto}
+h1{font-size:clamp(2.2rem,5.2vw,3.7rem);margin-top:12px}
+h1 em{display:block;font-style:italic;font-weight:500;font-size:1.4em;line-height:1}
+.sub{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.2rem,2.6vw,1.55rem);line-height:1.3;color:var(--wine);margin-top:22px;max-width:22ch}
+.swoosh{display:block;width:150px;height:8px;margin-top:10px}
+.info{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:18px}
+.info li{display:flex;gap:16px;align-items:flex-start}
+.info svg{flex:none;width:30px;height:30px;stroke:var(--wine);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.info .big{font-family:var(--serif);font-size:1.55rem;font-weight:600;color:var(--ink);line-height:1.1}
+.info .small{display:block;font-size:.95rem;color:var(--muted);margin-top:2px}
+.info .italic{font-style:italic}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:var(--wine);color:#fff;font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:20px 38px;border-radius:999px;font-size:1rem;box-shadow:0 10px 24px rgba(106,27,46,.28);transition:background .2s,transform .2s;min-width:0;max-width:100%;text-align:center}
+.btn:hover{background:var(--wine-deep);transform:translateY(-2px)}
+.btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.cta-row{margin-top:36px;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.vagas{display:inline-flex;align-items:center;gap:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--wine)}
+.vagas::before,.vagas::after{content:"";width:34px;height:1.5px;background:var(--gold)}
+.vagas span{border:1.5px solid var(--gold);border-radius:999px;padding:8px 24px;background:rgba(255,255,255,.55)}
+
+section{padding-block:76px}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-top:10px}
+h2 em{font-style:italic;font-weight:600}
+.center{text-align:center}
+.center .rule{margin-top:20px}
+
+/* mensagem */
+.msg{background:var(--cream)}
+.msg .lead{font-family:var(--serif);font-size:clamp(1.45rem,3.3vw,2.1rem);line-height:1.25;color:var(--wine);max-width:26ch;margin:18px auto 0;text-wrap:balance}
+.msg .lead em{font-weight:600}
+.msg .txt{max-width:56ch;margin:22px auto 0;color:var(--muted)}
+
+/* o que vive */
+.feel{background:linear-gradient(180deg,var(--peach),var(--cream))}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:44px;text-align:center}
+.item{background:rgba(255,255,255,.7);border:1px solid var(--gold-soft);border-radius:24px;padding:34px 26px}
+.item svg{width:38px;height:38px;stroke:var(--wine);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.item h3{font-size:1.4rem;margin-bottom:8px}
+.item p{font-size:.98rem;color:var(--muted)}
+
+.intro{max-width:58ch;margin:22px auto 0;color:var(--muted)}
+.tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px;max-width:760px;margin-left:auto;margin-right:auto}
+.tracks div{border:1.5px solid var(--gold);border-radius:20px;padding:20px 22px;background:rgba(255,255,255,.55)}
+.tracks b{display:block;font-family:var(--serif);font-size:1.3rem;font-weight:600;color:var(--wine);line-height:1.1}
+.tracks span{font-size:.95rem;color:var(--muted)}
+/* quem é */
+.who{background:var(--wine);color:#fff;position:relative;overflow:hidden}
+.who .arc{border-color:var(--gold);opacity:.4}
+.who h2{color:#fff}
+.who .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:48px;align-items:center;position:relative;z-index:1}
+.who .eyebrow{color:var(--gold)}
+.who p.t{color:#ecd7da;max-width:46ch;margin-top:18px}
+.who ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.who li{font-family:var(--serif);font-size:1.3rem;border-bottom:1px solid rgba(201,162,102,.5);padding-bottom:14px}
+
+/* anfitriãs */
+.hosts{display:flex;flex-wrap:wrap;justify-content:center;gap:36px 44px;margin-top:44px}
+.host{text-align:center;text-decoration:none;width:200px}
+.host .av{width:150px;height:150px;border-radius:50%;margin:0 auto 14px;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--gold),0 10px 24px rgba(107,4,25,.18);background:var(--peach);overflow:hidden}
+.host .av img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.1);image-rendering:auto}
+.host strong{display:block;font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--wine);line-height:1.1;margin-bottom:2px}
+.host span{font-size:.9rem;color:var(--wine);font-weight:500;overflow-wrap:anywhere}
+.hosts-note{margin:34px auto 0;max-width:56ch;color:var(--muted)}
+
+/* serviço */
+.svc{background:linear-gradient(160deg,#fbefe6,var(--peach))}
+.card{background:#fff;border:1px solid var(--gold-soft);border-radius:28px;padding:40px;margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;text-align:left;box-shadow:0 20px 50px rgba(106,27,46,.12)}
+.card dt{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:var(--coral);margin-bottom:6px}
+.card dd{margin:0;font-family:var(--serif);font-size:1.55rem;font-weight:600;color:var(--ink);line-height:1.15;min-width:0}
+.card dd small{display:block;font-family:var(--sans);font-weight:400;font-size:.95rem;color:var(--muted);margin-top:6px}
+.copy{margin-top:12px;background:none;border:1.5px solid var(--gold);border-radius:999px;padding:6px 16px;font:inherit;font-size:.85rem;color:var(--wine);cursor:pointer}
+.copy:hover{background:var(--cream)}
+.svc .vagas{margin-top:34px}
+
+/* final */
+.final{background:var(--cream);text-align:center}
+.final p.t{max-width:46ch;margin:20px auto 0;color:var(--muted)}
+.final .btn{margin-top:34px}
+footer{background:var(--wine-deep);color:#e6cfd3;padding-block:34px;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;align-items:center}
+footer b{font-family:var(--serif);font-weight:500;letter-spacing:.3em;font-size:1.3rem;color:#fff}
+footer a{text-decoration:none;font-weight:500;color:var(--gold)}
+
+@media (max-width:820px){
+  .herogrid{grid-template-columns:1fr;gap:36px}
+  .photo{max-width:420px;margin:0 auto;width:100%}
+  .cta-row{align-items:stretch}
+  .vagas{justify-content:center}
+}
+@media (max-width:520px){
+  section{padding-block:56px}
+  .card{padding:28px 22px}
+  .brand b{font-size:1.5rem}
+  .btn{padding:18px 24px;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
+</style>
+
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><b>ALMA</b><i></i><span>Escola para a Vida</span></div>
+    <div class="rule"></div>
+
+    <div class="herogrid">
+      <div class="photo" role="img" aria-label="Mãe beijando a testa da filha">
+        <img src="fotos/maefilha.jpg" alt="Mãe beijando a testa da filha" width="684" height="805" style="object-position:55% 40%">
+      </div>
+
+      <div class="herotext">
+        <p class="eyebrow">Alphaville · Vagas limitadas</p>
+        <h1>Encontro para <em>Mães</em></h1>
+        <p class="sub">Você não precisa enfrentar essa jornada sozinha</p>
+        <svg class="swoosh" viewBox="0 0 150 8" aria-hidden="true"><path d="M2 6 C40 1, 100 1, 148 5" fill="none" stroke="#d9744f" stroke-width="2.4" stroke-linecap="round"/></svg>
+
+        <ul class="info">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2"/><path d="M3.500 10h17M8 3v4M16 3v4M8 14h2M12 14h2M16 14h.5M8 17h2M12 17h2"/></svg>
+            <div><span class="big">03.12.26</span><span class="small">quinta-feira</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></svg>
+            <div><span class="big">15h às 17h</span></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.500-5.700-6.500-11a6.500 6.500 0 0 1 13 0c0 5.300-6.500 11-6.500 11z"/><circle cx="12" cy="10" r="2.400"/></svg>
+            <div><span class="big">Alameda Andrômeda, 912</span><span class="small">4º andar<br><span class="italic">Alphaville</span></span></div>
+          </li>
+        </ul>
+
+        <div class="cta-row">
+          <a class="btn" href="https://www.instagram.com/almaescolaparavida/" target="_blank" rel="noopener">Faça sua inscrição <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+          <span class="vagas"><span>Vagas limitadas</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="msg center">
+  <div class="wrap">
+    <p class="eyebrow">Uma pergunta para você</p>
+    <p class="lead">Você está preparando sua filha para o mundo, ou <em>deixando o mundo prepará-la?</em></p>
+    <div class="rule"></div>
+    <p class="txt">Criar uma menina é desafiador. São muitas influências e muitas mudanças. Você não precisa enfrentar isso sozinha: venha viver uma tarde com quem já percorreu esse caminho na prática.</p>
+  </div>
+</section>
+
+<section class="feel center">
+  <div class="wrap">
+    <p class="eyebrow">Conheça a ALMA</p>
+    <h2>Uma formação presencial para <em>meninas</em></h2>
+    <div class="rule"></div>
+    <p class="intro">A ALMA acompanha meninas e mães em caminhos separados, lado a lado. Neste encontro de cerca de 1h30, o primeiro do projeto, você conhece a ALMA de perto e descobre os temas que vamos trabalhar.</p>
+    <div class="grid">
+      <div class="item">
+        <svg viewBox="0 0 24 24"><path d="M12 3l2.400 5 5.600.8-4 3.900.9 5.500L12 15.600 7.100 18.200 8 12.700 4 8.800l5.600-.8z"/></svg>
+        <h3>Etiqueta</h3>
+        <p>Postura, convivência e boas maneiras para a vida em sociedade.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M14.500 9.200c-.5-.8-1.400-1.200-2.500-1.200-1.500 0-2.500.8-2.500 1.800 0 2.600 5.200 1.200 5.200 4 0 1.100-1.100 1.900-2.700 1.900-1.200 0-2.200-.5-2.700-1.300M12 6.500V8M12 16v1.500"/></svg>
+        <h3>Educação financeira</h3>
+        <p>Os primeiros passos para a menina entender o valor do dinheiro e decidir bem.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24"><path d="M12 3.500s6 6.200 6 10.300a6 6 0 0 1-12 0C6 9.700 12 3.500 12 3.500z"/><path d="M9.500 14a2.500 2.500 0 0 0 2.500 2.500"/></svg>
+        <h3>Questão hormonal</h3>
+        <p>Entender as mudanças do corpo e das emoções em cada fase.</p>
+      </div>
+      <div class="item">
+        <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.400-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg>
+        <h3>Sexualidade</h3>
+        <p>Uma ginecologista conversa com você sobre o tema, com clareza e acolhimento.</p>
+      </div>
+    </div>
+    <div class="tracks">
+      <div><b>Para as mães</b><span>acompanhamento próprio, com orientação e acolhimento</span></div>
+      <div><b>Para as meninas</b><span>formação presencial, no ritmo e na linguagem delas</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="who">
+  <div class="wrap cols">
+    <div>
+      <p class="eyebrow">Para quem é</p>
+      <h2>Para a mãe que quer educar com <em>intencionalidade</em></h2>
+      <p class="t">Maternidade intencional é escolher, todos os dias, os valores e o propósito que sua filha vai levar consigo.</p>
+    </div>
+    <ul>
+      <li>Limites que protegem sem afastar</li>
+      <li>Identidade: saber quem ela é</li>
+      <li>Conexão entre mãe e filha</li>
+    </ul>
+  </div>
+</section>
+
+<section class="center">
+  <div class="wrap">
+    <p class="eyebrow">Quem recebe você</p>
+    <h2>Grazi, Alyne e Juliana</h2>
+    <div class="rule"></div>
+    <div class="hosts">
+      <a class="host" href="https://www.instagram.com/grazisenedese/" target="_blank" rel="noopener"><div class="av"><img src="fotos/graz.jpg" alt="Grazi Senedese" width="260" height="260"></div><strong>Grazi Senedese</strong><span>@grazisenedese</span></a>
+      <a class="host" href="https://www.instagram.com/lycastrosanchemiranda/" target="_blank" rel="noopener"><div class="av"><img src="fotos/lyc.jpg" alt="Alyne" width="260" height="260"></div><strong>Alyne</strong><span>@lycastrosanchemiranda</span></a>
+      <a class="host" href="https://www.instagram.com/jnacamura/" target="_blank" rel="noopener"><div class="av"><img src="fotos/jna.jpg" alt="Juliana Nacamura" width="260" height="260"></div><strong>Juliana Nacamura</strong><span>@jnacamura</span></a>
+    </div>
+    <p class="hosts-note">Um encontro preparado com carinho pela ALMA, Escola para a Vida.</p>
+  </div>
+</section>
+
+<section class="svc center">
+  <div class="wrap">
+    <dl class="card" style="margin-top:0">
+      <div><dt>Data</dt><dd>03 de dezembro<small>quinta-feira, 2026</small></dd></div>
+      <div><dt>Horário</dt><dd>15h às 17h<small>chegue com 10 minutos de antecedência</small></dd></div>
+      <div>
+        <dt>Local</dt>
+        <dd>Alameda Andrômeda, 912<small>4º andar<br>Alphaville</small></dd>
+        <button class="copy" id="copy" type="button">Copiar endereço</button>
+      </div>
+    </dl>
+    <span class="vagas"><span>Vagas limitadas</span></span>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <p class="eyebrow">Inscrições abertas</p>
+    <h2>Garanta o seu lugar e <em>convide outra mãe</em></h2>
+    <div class="rule"></div>
+    <p class="t">Faça sua inscrição pelo link na bio do perfil da ALMA e compartilhe este convite com outra mãe.</p>
+    <a class="btn" href="https://www.instagram.com/almaescolaparavida/" target="_blank" rel="noopener">Faça sua inscrição <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+  </div>
+</section>
+
+
+<script>
+document.getElementById('copy').addEventListener('click',function(){
+  var b=this,t='Alameda Andrômeda, 912 – 4º andar – Alphaville';
+  function ok(){b.textContent='Endereço copiado';setTimeout(function(){b.textContent='Copiar endereço'},2000)}
+  try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){}
+});
+</script>
+</body>
+</html>
